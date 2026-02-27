@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-67,
+				-292
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "wimpy bf idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-83,
+				-258
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "wimpy bf up0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				-295
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "wimpy bf left0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-105,
+				-298
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "wimpy bf right0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-51,
+				-322
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "wimpy bf down0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-62,
+				-307
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "wimpy bf hey",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				-301
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "wimpy bf left miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-86,
+				-257
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "wimpy bf up miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-114,
+				-294
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "wimpy bf right miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-57,
+				-322
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "wimpy bf down miss",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BOYFRIEND",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "icon-wimpybf",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"camera_position": [
+		30,
+		320
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}
